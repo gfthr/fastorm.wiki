@@ -1,5 +1,3 @@
-## ActiveRecord中同时访问多个数据库
-
 我们先来看一下ActiveRecord（下简称AR）的基本配置：
 
 ```java
