@@ -1,5 +1,6 @@
 使用教程
 * [ORM-FastOrm基础](https://github.com/gfthr/fastorm/wiki/ORM-FastOrm%E5%9F%BA%E7%A1%80)
+* [利用etmvc编写用户管理小例子](https://github.com/gfthr/fastorm/wiki/%E5%88%A9%E7%94%A8etmvc%E7%BC%96%E5%86%99%E7%94%A8%E6%88%B7%E7%AE%A1%E7%90%86%E5%B0%8F%E4%BE%8B%E5%AD%90)
 * [FastOrm中同时访问多个数据库](https://github.com/gfthr/fastorm/wiki/FastOrm%E4%B8%AD%E5%90%8C%E6%97%B6%E8%AE%BF%E9%97%AE%E5%A4%9A%E4%B8%AA%E6%95%B0%E6%8D%AE%E5%BA%93)
 * [FastOrm中集成spring](https://github.com/gfthr/fastorm/wiki/FastOrm%E4%B8%AD%E9%9B%86%E6%88%90spring)
 * [FastOrm中使用事务](https://github.com/gfthr/fastorm/wiki/FastOrm%E4%B8%AD%E4%BD%BF%E7%94%A8%E4%BA%8B%E5%8A%A1)
